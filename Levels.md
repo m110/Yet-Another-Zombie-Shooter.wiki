@@ -4,7 +4,7 @@ New levels can be created using [Tiled Map Editor](http://www.mapeditor.org/).
 
 ## Objects
 
-### Entities
+### Entity
 
 | Property  | Value                                     | Details              |
 | --------- | ----------------------------------------- | -------------------- |
