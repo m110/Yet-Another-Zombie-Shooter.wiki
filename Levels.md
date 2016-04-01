@@ -10,6 +10,8 @@ There are three layers in use:
 * **walls** (tile layer) - for solid tiles that block movement and bullets
 * **background** (tile layer) - for background tiles
 
+![layers](http://i.imgur.com/BEUPp4D.png)
+
 **Note that both order and names of layers are important!**
 
 ## Objects
