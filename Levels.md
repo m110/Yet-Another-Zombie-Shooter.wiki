@@ -40,6 +40,7 @@ There are types of objects that have custom properties too. To make Tiled show c
 | start     | node    | Player's start position  |
 | end       | node    | Walking on this ends current level |
 | fence     | terrain | Blocks enemies, but Player can walk through |
+| dummy     | terrain | Node that can be used for any purpose, e.g. spawning entity on it's position |
 
 ### Entity
 
