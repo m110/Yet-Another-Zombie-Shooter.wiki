@@ -1,8 +1,39 @@
 # Config
 
+## Game
+
+| Parameter    | Type    | Possible values | Default | Details           |
+| ------------ | ------- | --------------- | ------- | ----------------- |
+| campaignAggroRange | float | number >= 0.0 | 350.0 | Distance from which enemies start to attack in campaign mode |
+| survivalAggroRange | float | number >= 0.0 | 5000.0 | Distance from which enemies start to attack in survival mode |
+| drawDamage | boolean | true or false | true | Whether damage indicators should be visible or not |
+
+## Player
+
+| Parameter    | Type    | Possible values | Default | Details           |
+| ------------ | ------- | --------------- | ------- | ----------------- |
+| baseHealth       | integer | number > 0  | 100     | Base and maximum health |
+| baseStamina      | integer | number >= 0 | 100     | Base and maximum stamina | 
+| staminaUseTime   | float | number >= 0.0 | 0.01    | How often stamina is drained on sprint |
+| staminaRegenTime | float | number >= 0.0 | 0.1     | How fast stamina regenerates |
+| baseVelocity     | float | number > 0.0  | 8.0     | Basic movement speed |
+| sprintVelocityBonus | float | number >= 0.0 | 4.0  | Bonus speed when sprinting |
+| weaponChangeTime    | float | seconds | 0.4  | How long it takes to change a weapon |
+| stepTime         | float    | number > 0.0  | 0.35 | How often should step sound play | 
+| steps            | float    | number > 0    | 3    | How many steps are played in sound effect |
+
 ## Weapons
 
 Defined in config/weapons.ini
+
+### Base
+
+| Parameter    | Type    | Possible values | Default | Details           |
+| ------------ | ------- | --------------- | ------- | ----------------- |
+| baseVelocity | float   | number >= 0.0   | 10.0    | Base velocity of a bullet |
+| burstFactor  | float   | number >= 0.0   | 0.2     | How much multiple bullets spread |
+
+### Each weapon
 
 | Parameter    | Type    | Possible values | Default | Details           |
 | ------------ | ------- | --------------- | ------- | ----------------- |
