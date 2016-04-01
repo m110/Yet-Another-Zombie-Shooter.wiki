@@ -33,12 +33,12 @@ There are three layers in use:
 
 ### Spawner
 
-| Property  | Value                                     | Details              |
+| Property  | Value   | Details              |
 | --------- | --------| -------------------- |
-| type      | spawner | Spawns an spawner    |
+| type      | spawner | Spawns a spawner    |
 | name      | spawner | Any name |
 
-Custom properties:
+*Custom properties:*
 
 | Property  | Type    | Details                     |
 | --------- | ------  | --------------------------- |
