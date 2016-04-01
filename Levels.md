@@ -35,16 +35,25 @@ There are types of objects that have custom properties too. To make Tiled show c
 
 ### Special blocks
 
-| Name      | Type    | Details                  |
+| Type      | Name    | Details                  |
 | --------- | ------- | ------------------------ |
-| start     | node    | Player's start position  |
-| end       | node    | Walking on this ends current level |
-| fence     | terrain | Blocks enemies, but Player can walk through |
-| dummy     | terrain | Node that can be used for any purpose, e.g. spawning entity on it's position |
+| node      | start   | Player's start position  |
+| node      | end     | Walking on this ends current level |
+| terrain   | fence   | Blocks enemies, but Player can walk through |
+| terrain   | dummy   | Node that can be used for any purpose, e.g. spawning entity on it's position |
+
+### Pickups
+
+| Type      | Name    | Details                  |
+| --------- | ------- | ------------------------ |
+| crate     | Any weapon name | Provides a weapon with one full magazine  |
+| ammo      | Any weapon name | Provides one magazine for chosen weapon   |
+| bonus     | adrenaline      | Boosts player stamina regen for a short time |
+| bonus     | medpack         | Heals player over time |
 
 ### Entity
 
-| Property  | Value                                     | Details              |
+| Property  | Value                             | Details              |
 | --------- | --------------------------------- | -------------------- |
 | **type**  | entity                            | Spawns an entity     |
 | **name**  | zombie, charger, spitter, boomer  | Entity to be spawned |
