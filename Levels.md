@@ -28,21 +28,21 @@ There are three layers in use:
 
 | Property  | Value                                     | Details              |
 | --------- | --------------------------------- | -------------------- |
-| type      | entity                            | Spawns an entity     |
-| name      | zombie, charger, spitter, boomer  | Entity to be spawned |
+| **type**  | entity                            | Spawns an entity     |
+| **name**  | zombie, charger, spitter, boomer  | Entity to be spawned |
 
 ### Spawner
 
 | Property  | Value   | Details              |
 | --------- | --------| -------------------- |
-| type      | spawner | Spawns a spawner    |
-| name      | spawner | Any name |
+| **type**  | spawner | Spawns a spawner    |
+| **name**  | spawner | Any name |
 
-*Custom properties:*
+**Custom properties:**
 
 | Property  | Type    | Details                     |
 | --------- | ------  | --------------------------- |
-| entity    | string  | Entity name to be spawned   |
-| interval  | float   | How often spawn occurs in seconds |
-| max       | integer | Maximum entities that can be alive at a time |
+| **entity**   | string  | Entity name to be spawned   |
+| **interval** | float   | How often spawn occurs in seconds |
+| **max**      | integer | Maximum entities that can be alive at a time |
 
