@@ -16,7 +16,6 @@ There are three layers in use:
 
 ## Objects
 
-
 ### Special blocks
 
 | Name      | Type    | Details                  |
@@ -31,3 +30,12 @@ There are three layers in use:
 | --------- | ----------------------------------------- | -------------------- |
 | type      | entity                                    | Spawns an entity     |
 | name      | zombie, charger, spitter, boomer, spawner | Entity to be spawned |
+
+### Spawner
+
+| Property  | Type    | Details                     |
+| --------- | ------  | --------------------------- |
+| entity    | string  | Entity name to be spawned   |
+| interval  | float   | How often spawn occurs in seconds |
+| max       | integer | Maximum entities that can be alive at a time |
+
