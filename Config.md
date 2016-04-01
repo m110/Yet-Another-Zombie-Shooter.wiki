@@ -2,6 +2,8 @@
 
 ## Game
 
+Defined in config/game.ini
+
 | Parameter    | Type    | Possible values | Default | Details           |
 | ------------ | ------- | --------------- | ------- | ----------------- |
 | campaignAggroRange | float | number >= 0.0 | 350.0 | Distance from which enemies start to attack in campaign mode |
@@ -9,6 +11,8 @@
 | drawDamage | boolean | true or false | true | Whether damage indicators should be visible or not |
 
 ## Player
+
+Defined in config/player.ini
 
 | Parameter    | Type    | Possible values | Default | Details           |
 | ------------ | ------- | --------------- | ------- | ----------------- |
