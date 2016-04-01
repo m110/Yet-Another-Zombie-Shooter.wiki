@@ -21,6 +21,8 @@ Object are defined on the object layer and have a set of properties. Two of them
 * Name
 * Type
 
+Width and height are currently not used, so just use whatever size fits you and the map scale.
+
 An example of defined object:
 
 ![object example](http://i.imgur.com/NhZQfNb.png)
@@ -28,7 +30,7 @@ An example of defined object:
 There are types of objects that have custom properties too. To make Tiled show custom properties for each type:
 
 1. **View -> Object Types Editor**
-2. **File -> Import Object Types...*
+2. **File -> Import Object Types...**
 3. Select [objecttypes.xml](https://raw.githubusercontent.com/m110/Yet-Another-Zombie-Shooter/master/scripts/objecttypes.xml) file from repository
 
 ### Special blocks
