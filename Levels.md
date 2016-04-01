@@ -27,11 +27,18 @@ There are three layers in use:
 ### Entity
 
 | Property  | Value                                     | Details              |
-| --------- | ----------------------------------------- | -------------------- |
-| type      | entity                                    | Spawns an entity     |
-| name      | zombie, charger, spitter, boomer, spawner | Entity to be spawned |
+| --------- | --------------------------------- | -------------------- |
+| type      | entity                            | Spawns an entity     |
+| name      | zombie, charger, spitter, boomer  | Entity to be spawned |
 
 ### Spawner
+
+| Property  | Value                                     | Details              |
+| --------- | --------| -------------------- |
+| type      | spawner | Spawns an spawner    |
+| name      | spawner | Any name |
+
+Custom properties:
 
 | Property  | Type    | Details                     |
 | --------- | ------  | --------------------------- |
