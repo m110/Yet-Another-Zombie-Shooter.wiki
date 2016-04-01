@@ -2,6 +2,16 @@
 
 New levels can be created using [Tiled Map Editor](http://www.mapeditor.org/).
 
+## Layers
+
+There are three layers in use:
+
+* **actors** (object layer) - for all dynamic objects spawned on the map
+* **walls** (tile layer) - for solid tiles that block movement and bullets
+* **background** (tile layer) - for background tiles
+
+**Note that both order and names of layers are important!**
+
 ## Objects
 
 ### Entity
