@@ -16,6 +16,21 @@ There are three layers in use:
 
 ## Objects
 
+Object are defined on the object layer and have a set of properties. Two of them are mandatory:
+
+* Name
+* Type
+
+An example of defined object:
+
+![object example](http://i.imgur.com/NhZQfNb.png)
+
+There are types of objects that have custom properties too. To make Tiled show custom properties for each type:
+
+1. **View -> Object Types Editor**
+2. **File -> Import Object Types...*
+3. Select [objecttypes.xml](https://raw.githubusercontent.com/m110/Yet-Another-Zombie-Shooter/master/scripts/objecttypes.xml) file from repository
+
 ### Special blocks
 
 | Name      | Type    | Details                  |
