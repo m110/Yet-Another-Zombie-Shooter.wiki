@@ -16,6 +16,15 @@ There are three layers in use:
 
 ## Objects
 
+
+### Special blocks
+
+| Name      | Type    | Details                  |
+| --------- | ------- | ------------------------ |
+| start     | node    | Player's start position  |
+| end       | node    | Walking on this ends current level |
+| fence     | terrain | Blocks enemies, but Player can walk through |
+
 ### Entity
 
 | Property  | Value                                     | Details              |
