@@ -26,6 +26,31 @@ Defined in config/player.ini
 | stepTime         | float    | number > 0.0  | 0.35 | How often should step sound play | 
 | steps            | float    | number > 0    | 3    | How many steps are played in sound effect |
 
+## Entities
+
+Defined in config/entities.ini
+
+| Parameter    | Type    | Possible values | Default | Details           |
+| ------------ | ------- | --------------- | ------- | ----------------- |
+| points       | integer | number >= 0     | 0       | How many points player will get for killing this enemy |
+| health       | integer | number > 0      | 100     | Base and maximum health |
+| damageMin    | integer | number >= 0     | 1       | Minimal damage entity can deal |
+| damageMax    | integer | number >= 0     | 1       | Maximal damage entity can deal |
+| velocity     | float   | number >= 0.0   | 1.0     | Base movement speed |
+| attackInterval | float | number >= 0.0   | 1.0     | Time between attacks |
+| ai           | string  | ai name - see below | none | Type of entity's AI |
+
+### AI types
+
+| Name  | Details |
+| ----- | ------- |
+| none  | Does nothing |
+| chase | Chases the victim and attacks in melee range |
+| charger | Charges at the victim from distance |
+| boomer  | Blows up on contact with the victim |
+| spawner | Spawns other entities nearby |
+| spitter | Shoots goo at the victim and moves towards |
+
 ## Weapons
 
 Defined in config/weapons.ini
