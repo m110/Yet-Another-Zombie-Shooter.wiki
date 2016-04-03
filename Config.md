@@ -90,7 +90,7 @@ Defined in config/pickups.ini
 | Parameter    | Type    | Possible values | Details           |
 | ------------ | ------- | --------------- | ----------------- |
 | texture      | string  | Name of texture file | Can be a directory if pickups have multiple textures |
-| effect       | effect  | One of effects  | See below for effects |
+| effect       | string  | One of effects  | See below for effects |
 
 ## Pickups effects
 
