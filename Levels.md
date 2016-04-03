@@ -48,8 +48,8 @@ There are types of objects that have custom properties too. To make Tiled show c
 | --------- | ------- | ------------------------ |
 | crate     | Any weapon name | Provides a weapon with one full magazine  |
 | ammo      | Any weapon name | Provides one magazine for chosen weapon   |
-| bonus     | adrenaline      | Boosts player stamina regen for a short time |
-| bonus     | medpack         | Heals player over time |
+| adrenaline | adrenaline      | Boosts player stamina regen for a short time |
+| medpack    | medpack         | Heals player over time |
 
 ### Entity
 
