@@ -1,6 +1,4 @@
-# Config
-
-## Game
+# Game
 
 Defined in config/game.ini
 
@@ -10,7 +8,7 @@ Defined in config/game.ini
 | survivalAggroRange | float | number >= 0.0 | 5000.0 | Distance from which enemies start to attack in survival mode |
 | drawDamage | boolean | true or false | true | Whether damage indicators should be visible or not |
 
-## Player
+# Player
 
 Defined in config/player.ini
 
@@ -26,7 +24,7 @@ Defined in config/player.ini
 | stepTime         | float    | number > 0.0  | 0.35 | How often should step sound play | 
 | steps            | float    | number > 0    | 3    | How many steps are played in sound effect |
 
-## Entities
+# Entities
 
 Defined in config/entities.ini
 
@@ -40,7 +38,7 @@ Defined in config/entities.ini
 | attackInterval | float | number >= 0.0   | 1.0     | Time between attacks |
 | ai           | string  | ai name - see below | none | Type of entity's AI |
 
-### AI types
+## AI types
 
 | Name  | Details |
 | ----- | ------- |
@@ -51,18 +49,18 @@ Defined in config/entities.ini
 | spawner | Spawns other entities nearby |
 | spitter | Shoots goo at the victim and moves towards |
 
-## Weapons
+# Weapons
 
 Defined in config/weapons.ini
 
-### Base
+## Base
 
 | Parameter    | Type    | Possible values | Default | Details           |
 | ------------ | ------- | --------------- | ------- | ----------------- |
 | baseVelocity | float   | number >= 0.0   | 10.0    | Base velocity of a bullet |
 | burstFactor  | float   | number >= 0.0   | 0.2     | How much multiple bullets spread |
 
-### Each weapon
+## Each weapon
 
 | Parameter    | Type    | Possible values | Default | Details           |
 | ------------ | ------- | --------------- | ------- | ----------------- |
@@ -84,4 +82,42 @@ Defined in config/weapons.ini
 | laserSight   | boolean | true or false   | false   | Is laser sight enabled for the weapon |
 | pierceChance | float   | number >= 0.0   | 0.0     | The chance bullet will pierce victim's body (1.0 means 100% |
 | pierceDamage | float   | number >= 0.0   | 1.0     | How much the damage will decrease after piercing (1.0 means no change) |
-                                               
+
+# Pickups
+
+Defined in config/pickups.ini
+
+| Parameter    | Type    | Possible values | Details           |
+| ------------ | ------- | --------------- | ----------------- |
+| texture      | string  | Name of texture file | Can be a directory if pickups have multiple textures |
+| effect       | effect  | One of effects  | See below for effects |
+
+## Pickups effects
+
+### heal
+
+Heals player instantly.
+
+* **heal** - heal amount
+
+### healOverTime
+
+Heals player over time.
+
+* **heal** - total heal amount
+* **duration** - how long will this effect last on player in seconds
+* **ticks** - number of heals over time
+
+### adrenaline
+
+Turns faster stamina regeneration on Player.
+
+* **duration** - how long this effect will last in seconds 
+
+### crate
+
+Adds weapon to player's equipment.
+
+### ammo
+
+Adds magazine for chosen player's weapon.
